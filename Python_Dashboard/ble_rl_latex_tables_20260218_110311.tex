@@ -1,0 +1,64 @@
+
+\begin{table}[h]
+\centering
+\caption{Summary Statistics for RL Agent (DEPLOY) vs Baseline Configuration}
+\label{tab:performance_summary}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Metric} & \textbf{Deploy} & \textbf{Baseline} & \textbf{Difference} & \textbf{Improvement} \\
+\hline
+Avg Latency (ms) & $27.93 \pm 0.80$ & $35.82 \pm 0.86$ & $7.89$ & +22.0\% \\
+Throughput (pkt/s) & $250.9 \pm 15.4$ & $113.4 \pm 21.6$ & $137.5$ & +121.3\% \\
+Buds Latency (ms) & $9.35$ & $19.70$ & $10.36$ & +52.6\% \\
+Mouse Latency (ms) & $10.85$ & $19.88$ & $9.03$ & +45.4\% \\
+Keyboard Latency (ms) & $100.00$ & $100.03$ & $0.03$ & +0.0\% \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Statistical Significance Tests for Latency Comparison}
+\label{tab:statistical_tests}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Test} & \textbf{Statistic} & \textbf{p-value} & \textbf{Significant} & \textbf{Interpretation} \\
+\hline
+Independent t-test & -114.8353 & 0.0000 & Yes & Significant difference \\
+Mann-Whitney U & 780.0000 & 0.0000 & Yes & Non-parametric confirmation \\
+Levene's Test & 15.3634 & 0.0001 & Yes & Unequal variances \\
+\hline
+\end{tabular}
+\columnwidth
+\vspace{5pt}\small \textit{Note: Significance threshold $\alpha = 0.05$}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{95\% Confidence Intervals for Mean Latency}
+\label{tab:confidence_intervals}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Configuration} & \textbf{Mean} & \textbf{95\% CI Lower} & \textbf{95\% CI Upper} & \textbf{CI Width} \\
+\hline
+RL Agent & $27.93$ & $27.84$ & $28.02$ & $0.17$ \\
+Baseline & $35.82$ & $35.72$ & $35.93$ & $0.21$ \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Effect Sizes and Improvements}
+\label{tab:effect_sizes}
+\begin{tabular}{lcc}
+\hline
+\textbf{Metric} & \textbf{Value} & \textbf{Interpretation} \\
+\hline
+Cohen's $d$ & 9.528 & Large effect \\
+Latency Improvement & +22.0\% & Improvement \\
+Throughput Improvement & +121.3\% & Improvement \\
+Stability Improvement & -0.5\% CV & More stable \\
+\hline
+\end{tabular}
+\end{table}

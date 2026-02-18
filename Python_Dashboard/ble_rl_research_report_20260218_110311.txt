@@ -1,0 +1,53 @@
+================================================================================
+BLE RL SCHEDULER - RESEARCH RESULTS REPORT
+================================================================================
+Generated: 2026-02-18 11:03:12
+
+METHODOLOGY
+--------------------------------------------------------------------------------
+Dataset: 342 RL Agent samples, 254 Baseline samples
+Total time span: 0.2 - 5.0 minutes
+Statistical Methods:
+  • Independent samples t-test for mean comparison
+  • Mann-Whitney U test (non-parametric alternative)
+  • Levene's test for variance equality
+  • 95% confidence intervals for mean estimates
+  • Cohen's d for effect size measurement
+  • Significance threshold: α = 0.05
+
+RESULTS
+--------------------------------------------------------------------------------
+
+1. PRIMARY OUTCOME: Average Latency
+   RL Agent:    27.93 ± 0.80 ms
+   Baseline:    35.82 ± 0.86 ms
+   Improvement: +22.0%
+   RL Agent 95% CI:  [27.84, 28.02] ms
+   Baseline 95% CI:  [35.72, 35.93] ms
+   t-test:      t = -114.8353, p = 0.0000 (Significant)
+   Mann-Whitney U: U = 780.0000, p = 0.0000 (Significant)
+
+2. SECONDARY OUTCOME: Throughput
+   RL Agent:    250.9 ± 15.4 packets/s
+   Baseline:    113.4 ± 21.6 packets/s
+   Improvement: +121.3%
+
+3. DEVICE-SPECIFIC LATENCIES
+   Buds:       9.35 ms (Deploy) vs 19.70 ms (Baseline) - +52.6%
+   Mouse:      10.85 ms (Deploy) vs 19.88 ms (Baseline) - +45.4%
+   Keyboard:   100.00 ms (Deploy) vs 100.03 ms (Baseline) - +0.0%
+
+4. EFFECT SIZE
+   Cohen's d: 9.528 (Large effect)
+
+INTERPRETATION
+--------------------------------------------------------------------------------
+The RL Agent configuration achieved a 22.0% reduction in average
+latency compared to the Baseline configuration. This improvement is achieved through
+the reinforcement learning algorithm's ability to adaptively schedule BLE connections
+based on device characteristics and network conditions.
+
+The device-specific improvements indicate that the RL Agent effectively optimizes
+scheduling for heterogeneous devices with different latency requirements and patterns.
+
+================================================================================
